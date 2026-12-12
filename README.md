@@ -4,7 +4,7 @@ CapyLingo is a Duolingo-inspired language learning app built for the SDE Fullsta
 
 [Source code](https://github.com/RashiKamrani/CapyLingo) · [Backend health](https://capylingo-1.onrender.com/) · [Interactive API docs](https://capylingo-1.onrender.com/docs)
 
-**Web demo** — Public frontend URL pending. Run the app locally using the instructions below.
+**Web demo** — [Launch CapyLingo – EasyLearn](https://capylingo-easylearn.vercel.app/)
 
 ## Try a lesson
 
