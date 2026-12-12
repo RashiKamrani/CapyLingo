@@ -1,0 +1,493 @@
+/* CapyLingo: original mascot artwork and lesson interface */
+:root {
+  --primary: #438c32;
+  --primary-dark: #326c25;
+  --capy-green: #78b94c;
+  --capy-ink: #30412c;
+  --capy-border: #dce8d5;
+}
+
+/* Shared mascot artwork */
+.brand-mascot, .mascot, .lesson-mascot {
+  background-image: url("/capybara.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.mascot { width: 180px; height: 180px; margin: 0 auto; }
+.lesson-mascot { width: 132px; height: 132px; flex-shrink: 0; }
+.brand { color: var(--primary); }
+.primary-button { background: var(--primary); border-bottom-color: var(--primary-dark); }
+.primary-button:hover:not(:disabled) { background: #519a3c; }
+.nav-active { color: #326c25; background: #e8f5de; border-color: #b7d99f; }
+.unit-banner { background: #438c32; box-shadow: 0 5px 0 #326c25; }
+.available .node-center { background: #438c32; box-shadow: inset 0 -5px 0 #326c25; }
+.progress-fill { background: var(--capy-green); }
+.teal { color: var(--primary); }
+.mascot-card { background: #fff7e7; border-color: #eddfc3; }
+.welcome { position: relative; min-height: 114px; padding-right: 112px; }
+.welcome::after {
+  content: ""; position: absolute; inset: 0 0 auto auto; width: 108px; height: 108px;
+  background: url("/capybara.svg") center / contain no-repeat;
+  animation: capy-gentle-float 3.6s ease-in-out infinite;
+  pointer-events: none;
+}
+.section-panel::before {
+  content: ""; display: block; width: 104px; height: 96px; margin: 0 auto 14px;
+  background: url("/capybara.svg") center / contain no-repeat;
+}
+.lesson-screen { min-height: 100vh; display: flex; flex-direction: column; background: #fff; color: var(--capy-ink); }
+.lesson-header {
+  width: min(920px, 100%); margin: 28px auto 12px; padding: 0 26px;
+  display: flex; align-items: center; gap: 22px;
+}
+.lesson-header a { color: #83917f; flex-shrink: 0; }
+.lesson-header .stat { flex-shrink: 0; }
+.lesson-progress-track { flex: 1; min-width: 0; height: 18px; border-radius: 99px; background: #e7eee2; overflow: hidden; }
+.lesson-progress-fill { height: 100%; background: linear-gradient(90deg,#63a83d,#a7d865); border-radius: 99px; transition: width .4s ease; }
+.lesson-content {
+  flex: 1; width: min(720px, 100%); margin: 18px auto 0; padding: 18px 26px 38px;
+}
+.lesson-content .eyebrow { color: var(--primary) !important; }
+.lesson-content h1 {
+  font-family: var(--font-fredoka, sans-serif); font-size: clamp(25px,4vw,36px);
+  font-weight: 600; line-height: 1.15; margin: 10px 0 22px;
+}
+.question-bubble { display: flex; gap: 18px; align-items: center; margin: 0 0 26px; }
+.lesson-mascot { animation: capy-gentle-float 3.6s ease-in-out infinite; }
+.question-bubble p {
+  flex: 1; position: relative; background: #f7fbf3; border: 2px solid var(--capy-border);
+  border-radius: 20px; padding: 20px; font-size: 20px; font-weight: 800; line-height: 1.4;
+}
+.question-bubble p::before {
+  content: ""; position: absolute; width: 14px; height: 14px; background: #f7fbf3;
+  border-left: 2px solid var(--capy-border); border-bottom: 2px solid var(--capy-border);
+  left: -9px; top: calc(50% - 7px); transform: rotate(45deg);
+}
+.choice-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; }
+.choice {
+  display: flex; align-items: center; gap: 12px; min-height: 68px; width: 100%;
+  padding: 15px 17px; background: #fff; border: 2px solid var(--capy-border);
+  border-bottom-width: 4px; border-radius: 15px; font-size: 17px; font-weight: 800;
+  text-align: left; cursor: pointer; transition: background .18s, transform .18s, border-color .18s;
+}
+.choice:hover:not(:disabled), .word-chip:hover:not(:disabled) { transform: translateY(-2px); background: #f2f8eb; }
+.choice.selected { background: #e7f5db; border-color: #78b94c; color: #326c25; }
+.choice-number {
+  display: grid; place-items: center; min-width: 28px; height: 28px; border: 1px solid var(--capy-border);
+  border-radius: 8px; color: #71876a; font-size: 13px;
+}
+.answer-area { min-height: 110px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px; padding: 16px 0; border-bottom: 2px solid var(--capy-border); }
+.word-bank { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 25px; }
+.word-chip {
+  padding: 12px 17px; border: 2px solid var(--capy-border); border-bottom-width: 4px;
+  border-radius: 12px; background: white; font-size: 17px; font-weight: 800; cursor: pointer;
+}
+.word-chip:disabled { opacity: .35; cursor: not-allowed; }
+.matching-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+.matching-column { display: flex; flex-direction: column; gap: 10px; }
+.matching-column h3 { text-align: center; color: #587b45; font-size: 18px; }
+.matching-column .choice { justify-content: center; text-align: center; min-height: 55px; }
+.choice.matched { background: #e3f0dc; border-color: #aacb9c; color: #326c25; opacity: .8; }
+.reset-button { color: var(--primary); font-weight: 800; margin-top: 12px; padding: 8px; }
+.text-answer { width: 100%; border: 2px solid var(--capy-border); background: #f8fbf5; border-radius: 15px; padding: 18px; font-size: 19px; }
+.text-answer:focus { outline: 2px solid #78b94c; outline-offset: 2px; }
+.lesson-footer { background: #fff; border-top: 2px solid #e4eadf; padding: 20px 26px; }
+.lesson-footer-inner { width: min(920px,100%); margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.lesson-footer .primary-button { min-width: 176px; margin: 0; background: var(--primary); border-bottom: 4px solid var(--primary-dark); color: white; border-radius: 13px; padding: 15px 22px; text-transform: uppercase; font-weight: 900; }
+.lesson-footer .primary-button:disabled { opacity: .45; cursor: not-allowed; }
+.feedback-correct { color: #326c25; background: #e5f5d8; border-color: #bddba8; animation: capy-feedback .3s ease both; }
+.feedback-wrong { color: #b43e50; background: #fff0ee; border-color: #efb3b0; animation: capy-feedback .3s ease both; }
+.feedback-wrong .primary-button, .feedback-wrong .primary-button:hover:not(:disabled) { background: #d94d66; border-bottom-color: #ad354a; }
+.feedback-content { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.feedback-content::before { content: ""; width: 70px; height: 70px; flex-shrink: 0; background: url("/capybara.svg") center / contain no-repeat; }
+.feedback-content svg { flex-shrink: 0; }
+.feedback-content h2 { font-size: 22px; font-weight: 600; margin: 0; }
+.feedback-content p { margin: 4px 0 0; overflow-wrap: anywhere; }
+.result-screen { min-height: 100vh; background: #f5faef; display: grid; place-items: center; padding: 24px; }
+.result-modal { width: min(580px,100%); background: white; padding: 32px 26px; text-align: center; border: 2px solid var(--capy-border); border-radius: 26px; box-shadow: 0 12px 40px #326c2515; }
+.result-modal > svg { margin: auto; }
+.result-modal .mascot { width: 180px; height: 180px; background-image: url("/capybara.svg"); }
+.result-modal h1 { font-size: clamp(28px,5vw,40px); color: var(--primary); font-weight: 700; margin: 12px 0 0; }
+.result-modal h2 { font-size: 24px; margin: 5px 0; }
+.result-modal p { color: #637b59; margin: 12px 0; }
+.result-stats { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 10px; margin: 24px 0; }
+.result-stat { display: flex; flex-direction: column; align-items: center; gap: 8px; border: 2px solid var(--capy-border); border-radius: 14px; padding: 14px 6px; }
+.result-stat strong { font-size: 22px; font-weight: 850; }
+.result-stat span { font-size: 12px; }
+.celebration { animation: capy-celebrate .5s ease both; }
+.back-link { display: block; margin-top: 12px; color: #587b45; font-weight: 800; }
+.error-message { color: #b43e50; margin-top: 12px; }
+.muted { color: #778775; }
+@keyframes capy-gentle-float { 0%,100% {transform: translateY(0)} 50% {transform: translateY(-6px)} }
+@keyframes capy-feedback { from {opacity: .4;transform: translateY(8px)} to {opacity:1;transform: translateY(0)} }
+@keyframes capy-celebrate { from {opacity:0;transform:scale(.88)} to {opacity:1;transform:scale(1)} }
+@media (max-width: 600px) {
+  .welcome { padding-right: 74px; }
+  .welcome::after { width: 70px; height: 76px; }
+  .lesson-header { margin: 18px auto 4px; gap: 12px; padding: 0 16px; }
+  .lesson-content { padding: 18px 16px 24px; }
+  .lesson-mascot { width: 84px; height: 84px; }
+  .question-bubble { gap: 12px; }
+  .question-bubble p { font-size: 16px; padding: 14px; }
+  .choice-grid { grid-template-columns: 1fr; gap: 10px; }
+  .choice { min-height: 54px; padding: 12px; }
+  .matching-grid { gap: 10px; }
+  .lesson-footer { padding: 16px; }
+  .lesson-footer-inner { flex-direction: column; align-items: stretch; }
+  .lesson-footer .primary-button { width: 100%; }
+  .feedback-content::before { width: 44px; height: 44px; }
+  .feedback-content h2 { font-size: 18px; }
+  .result-stat strong { font-size: 17px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lesson-mascot, .welcome::after, .feedback-correct, .feedback-wrong, .celebration { animation: none !important; }
+}
+/* PREMIUM LEARNING PATH */
+
+.learning-path {
+  padding: 45px 0;
+  gap: 18px;
+}
+
+.skill-left {
+  transform: translateX(-60px);
+}
+
+.skill-right {
+  transform: translateX(60px);
+}
+
+.skill-node {
+  position: relative;
+  transition: transform 0.2s ease;
+}
+
+.skill-node .node-center {
+  transition: transform 0.2s ease;
+}
+
+.skill-node.available .node-center {
+  background: #65ab40;
+  box-shadow: inset 0 -8px 0 #438c32;
+}
+
+.skill-node.available:hover {
+  transform: translateY(-5px);
+}
+
+.skill-node.available:active {
+  transform: translateY(3px);
+}
+
+.skill-node.available::before {
+  content: "START";
+  position: absolute;
+  top: -35px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  color: #438c32;
+  border: 2px solid #dce8d5;
+  border-radius: 12px;
+  padding: 5px 15px;
+  font-size: 12px;
+  font-weight: 900;
+  box-shadow: 0 3px 0 #dce8d5;
+  animation: start-bounce 2s ease-in-out infinite;
+}
+
+@keyframes start-bounce {
+  0%, 100% {
+    transform: translate(-50%, 0);
+  }
+
+  50% {
+    transform: translate(-50%, -5px);
+  }
+}
+
+/* RAISED BUTTONS */
+
+.primary-button {
+  border-radius: 15px;
+  border-bottom-width: 5px;
+  letter-spacing: 0.5px;
+  transition: transform 0.15s ease;
+}
+
+.primary-button:active:not(:disabled) {
+  transform: translateY(3px);
+}
+
+/* PLAYFUL UNIT HEADERS */
+
+.unit-banner {
+  border-radius: 20px;
+  background: linear-gradient(
+    120deg,
+    #438c32,
+    #79b94c
+  );
+  box-shadow: 0 5px 0 #326c25;
+}
+
+/* INTERACTIVE LESSON CARDS */
+
+.lesson-link {
+  border: 2px solid #c7e6b8;
+  border-bottom-width: 4px;
+  background: #edf8e4;
+  color: #326c25;
+  transition: transform 0.2s ease;
+}
+
+.lesson-link:hover:not(.locked-link) {
+  transform: translateY(-3px);
+  background: #e2f3d5;
+}
+
+.locked-link {
+  background: #f0f2ef;
+  color: #a0aaa0;
+  border-color: #e0e5de;
+}
+
+@media (max-width: 700px) {
+  .skill-left {
+    transform: translateX(-28px);
+  }
+
+  .skill-right {
+    transform: translateX(28px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skill-node.available::before {
+    animation: none;
+  }
+}
+/* PLAYFUL GAME ICONS */
+
+.nav-icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  transition: transform 0.2s;
+}
+
+.nav-icon.learn {
+  background: #e4f5da;
+  color: #4f9d40;
+}
+
+.nav-icon.leaderboard {
+  background: #fff2c7;
+  color: #d99b16;
+}
+
+.nav-icon.practice {
+  background: #ffe0e7;
+  color: #e95770;
+}
+
+.nav-icon.profile {
+  background: #dfedff;
+  color: #488dd8;
+}
+
+.nav-icon.settings {
+  background: #eee5fc;
+  color: #9572cc;
+}
+
+.nav-item:hover .nav-icon {
+  transform: rotate(-8deg) scale(1.1);
+}
+
+.skill-node.completed .node-center {
+  background: #f4bd3b;
+  box-shadow: inset 0 -7px 0 #d89b20;
+  color: white;
+}
+
+.skill-node.available .node-center {
+  background: #69b54b;
+  box-shadow: inset 0 -7px 0 #438c32;
+  color: white;
+}
+
+.skill-node.locked .node-center {
+  background: #e0e5df;
+  box-shadow: inset 0 -7px 0 #c1cbc0;
+  color: #a1ada0;
+}
+
+.node-center svg {
+  filter: drop-shadow(0 2px 1px #00000015);
+  stroke-width: 2.8;
+}
+
+@media (max-width: 700px) {
+  .nav-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .nav-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+/* CAPYBARA CHARACTER ANIMATIONS */
+
+/* Logo: little happy bounce */
+.capy-trail-dashboard .brand-lockup .brand-mascot {
+  animation: capy-bounce 2.5s ease-in-out infinite;
+}
+
+/* Dashboard mascot */
+.mascot-card .mascot,
+.trail-milestone-capy {
+  animation: capy-dance 3s ease-in-out infinite;
+}
+
+/* Loading lesson */
+.capy-loading .capy-character {
+  animation: capy-rock 1.8s ease-in-out infinite;
+}
+
+/* Curious capybara during lessons */
+.capy-lesson .lesson-mascot {
+  animation: capy-curious 4s ease-in-out infinite;
+}
+
+/* Correct answer: excited jump */
+.feedback-correct .feedback-content::before {
+  animation: capy-happy-jump 0.7s ease;
+}
+
+/* Incorrect answer: encouraging wiggle */
+.feedback-wrong .feedback-content::before {
+  animation: capy-wiggle 0.7s ease;
+}
+
+/* Lesson complete: celebration dance */
+.capy-result .celebration .capy-character {
+  animation: capy-dance 1.5s ease-in-out infinite;
+}
+
+/* Out of hearts: gentle breathing */
+.capy-result .result-modal:not(.celebration)
+.capy-character {
+  animation: capy-breathe 3s ease-in-out infinite;
+}
+
+/* ANIMATION DEFINITIONS */
+
+@keyframes capy-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes capy-rock {
+  0%, 100% {
+    transform: rotate(-6deg);
+  }
+
+  50% {
+    transform: rotate(6deg);
+  }
+}
+
+@keyframes capy-curious {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+
+  25% {
+    transform: rotate(-5deg);
+  }
+
+  75% {
+    transform: rotate(5deg);
+  }
+}
+
+@keyframes capy-happy-jump {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+
+  40% {
+    transform: translateY(-18px) scale(1.15);
+  }
+
+  75% {
+    transform: scale(1.05, 0.95);
+  }
+}
+
+@keyframes capy-wiggle {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+
+  25% {
+    transform: rotate(-9deg);
+  }
+
+  75% {
+    transform: rotate(9deg);
+  }
+}
+
+@keyframes capy-dance {
+  0%, 100% {
+    transform: rotate(-5deg) translateY(0);
+  }
+
+  25% {
+    transform: rotate(5deg) translateY(-8px);
+  }
+
+  50% {
+    transform: rotate(-5deg) translateY(0);
+  }
+
+  75% {
+    transform: rotate(5deg) translateY(-8px);
+  }
+}
+
+@keyframes capy-breathe {
+  0%, 100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.04);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .capy-trail-dashboard .brand-lockup .brand-mascot,
+  .mascot-card .mascot,
+  .trail-milestone-capy,
+  .capy-loading .capy-character,
+  .capy-lesson .lesson-mascot,
+  .feedback-correct .feedback-content::before,
+  .feedback-wrong .feedback-content::before,
+  .capy-result .result-modal .capy-character {
+    animation: none !important;
+  }
+}

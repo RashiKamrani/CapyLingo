@@ -1,0 +1,87 @@
+/* Desktop brand and the compact back-to-top control */
+.capy-trail-dashboard .sidebar .brand-lockup{flex-direction:column;justify-content:center;gap:1px}
+@media(min-width:1171px){
+ .capy-trail-dashboard .sidebar .brand-lockup .brand-tagline{display:block!important;margin:0;color:#69865a;font-size:13px;font-weight:900;letter-spacing:.25px}
+}
+.capy-trail-dashboard .topbar.capy-stats{justify-content:space-between;gap:0;z-index:32;isolation:isolate}
+.capy-stats .stat-slot{display:flex;position:relative;padding-block:10px}
+.capy-stats .stat{height:44px;padding:0 6px;border-radius:12px;gap:5px;background:none;border:0;cursor:pointer;font-size:16px}
+.capy-stats .stat[aria-expanded=true],.capy-stats .stat:hover{background:#f5f5f5}
+.capy-stats .stat .game-art{width:25px;height:25px}
+.capy-stats .stat .course-flag{width:32px;height:24px}
+.capy-stats .stat.flag{color:#555}
+.capy-stats .stat-flyout{--tip:50%;position:absolute;top:calc(100% - 2px);left:50%;transform:translateX(-50%);z-index:2;box-sizing:border-box;width:300px;padding:21px;background:white;color:#4b4b4b;border:2px solid #e5e5e5;border-radius:16px;box-shadow:0 4px 12px #00000008;font-size:16px;line-height:1.45}
+.stat-flyout::before{content:"";position:absolute;left:var(--tip);top:-8px;width:14px;height:14px;transform:translateX(-50%) rotate(45deg);background:inherit;border:solid #e5e5e5;border-width:2px 0 0 2px}
+.stat-flyout h3{margin:0;font-size:21px;color:inherit}
+.stat-flyout p{margin:6px 0 0;color:#777;font-weight:600}
+.stat-flyout button{background:none;border:none;color:#4b4b4b;cursor:pointer}
+.stat-flyout .stat-action{color:#1cb0f6;font-size:14px;letter-spacing:.6px;margin-top:10px;padding:5px 0}
+.capy-stats .slot-flag .stat-flyout{width:225px;padding:0}
+.slot-flag h3{padding:12px 18px;color:#aaa;letter-spacing:.4px;font-size:14px}
+.stat-flyout .course-choice{display:flex;width:100%;gap:16px;align-items:center;border-top:1px solid #eee;padding:13px 18px;font-size:16px;text-align:left}
+.course-choice:last-child{border-radius:0 0 14px 14px}
+.course-choice:hover{background:#f7f7f7}
+.course-choice[aria-pressed=true]{background:#ddf4ff;color:#1899d6}
+.course-choice svg{width:32px;height:24px}
+.capy-stats .slot-orange .stat-flyout{background:#fff4d5;color:#dd8c00;width:328px}
+.slot-orange .stat-flyout>svg{float:right;color:#ffbe48;margin-left:10px}
+.week-strip{display:flex;justify-content:space-between;clear:both;background:white;padding:12px 10px;border-radius:13px;margin-top:18px;color:#aaa;font-weight:900;font-size:14px;text-align:center}
+.week-strip i{display:grid;place-items:center;background:#eee;border-radius:50%;width:28px;height:28px;margin-top:6px}
+.week-strip [aria-current=date]{color:#ff9600}
+.week-strip .day-done{background:#ff9600;color:white}
+.capy-stats .slot-blue .stat-flyout,.capy-stats .slot-red .stat-flyout{right:0;left:auto;transform:none;--tip:calc(100% - 30px)}
+.slot-blue .stat-flyout .game-art{float:left;width:72px;height:86px;margin:0 14px 0 0}
+.stat-flyout progress{width:100%;accent-color:#ffc800;margin-top:12px}
+.slot-red .stat-flyout{text-align:center}
+.heart-row{display:flex;justify-content:center;gap:10px;margin:16px 0}
+.stat-flyout .refill-row{display:flex;width:100%;justify-content:space-between;align-items:center;margin-top:15px;border:2px solid #eee;border-bottom-width:4px;border-radius:13px;min-height:48px;font-size:13px;padding:10px}
+.refill-row b{color:#ae31cb}
+.refill-row:hover{background:#f7f7f7}
+@media(prefers-reduced-motion:no-preference){
+ .stat-flyout{animation:stat-in .14s ease-out}
+ @keyframes stat-in{from{opacity:0;translate:0 -4px}to{opacity:1;translate:0 0}}
+}
+@media(max-width:910px){
+ .capy-stats .stat-slot{position:static}
+ .capy-trail-dashboard .capy-stats .stat-slot .stat-flyout{top:60px;left:0;right:0;width:100%;max-width:100%;transform:none;max-height:calc(100dvh - 155px);overflow-y:auto;overscroll-behavior:contain}
+ .stat-flyout::before{display:none}
+ .capy-stats .stat-slot{min-width:0}
+ .capy-trail-dashboard .capy-stats .stat{padding:0 4px;font-size:15px;gap:3px}
+ .capy-trail-dashboard .capy-stats .stat .game-art{width:22px;height:22px}
+ .capy-trail-dashboard .capy-stats .stat .course-flag{width:28px;height:20px}
+}
+@media(max-width:700px){
+ .capy-trail-dashboard .sidebar{height:calc(68px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom)}
+ .capy-trail-dashboard .main-area{padding-bottom:calc(90px + env(safe-area-inset-bottom))}
+ .capy-trail-dashboard .sidebar .nav-item{min-height:50px;flex:1}
+ .capy-trail-dashboard .sidebar .nav-icon{max-width:70%}
+ .capy-trail-dashboard .content-area{padding-top:10px}
+ .capy-trail-dashboard .path-header{padding:12px 14px;gap:6px;min-height:84px}
+ .capy-trail-dashboard .path-header h2{font-size:19px;line-height:1.2}
+ .path-header .trail-guide-button{padding:11px}
+ .capy-trail-dashboard .unit-caption{min-width:0}
+ .capy-trail-dashboard .more-menu{bottom:calc(76px + env(safe-area-inset-bottom));max-height:65dvh;overflow:auto}
+ .capy-trail-dashboard .section-panel,.capy-trail-dashboard .vivid-page{min-width:0;overflow-wrap:anywhere}
+ .capy-trail-dashboard .next-section{margin-bottom:12px}
+ .capy-trail-dashboard .course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .capy-trail-dashboard .path-header .back-to-lesson{top:calc(100dvh - 205px - env(safe-area-inset-bottom))}
+ .capy-trail-dashboard .topbar.capy-stats{padding:0}
+ .capy-trail-dashboard .capy-stats .stat{font-size:clamp(12px,3.7vw,15px);padding:0 2px}
+}
+@media(max-width:370px){
+ .capy-trail-dashboard .capy-stats .stat .game-art{width:18px;height:18px}
+ .capy-trail-dashboard .sidebar .nav-item{gap:0}
+ .capy-trail-dashboard .main-area{padding-inline:10px}
+ .week-strip i{width:24px;height:24px}
+}
+
+.phone-brand{display:none}
+@media(max-width:700px){
+ .phone-brand{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:46px;padding-left:50px;margin:0 auto 12px;width:max-content;background:url(/capybara.svg) no-repeat left center/41px}
+ .phone-brand strong{color:#58b900;letter-spacing:-.6px;font:600 23px/1.1 var(--font-fredoka),sans-serif}
+ .phone-brand span{font-size:12px;font-weight:900;color:#69865a}
+ .capy-trail-dashboard .conversation{padding-right:29%;background-size:auto 64%}
+ .capy-trail-dashboard .vivid-shop-row{flex-wrap:wrap;gap:10px}
+ .capy-trail-dashboard .vivid-shop-row>div{min-width:115px}
+}
+@media(max-width:910px){.capy-trail-dashboard[data-page="Courses"] .topbar.capy-stats{display:none}}

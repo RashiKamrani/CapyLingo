@@ -1,0 +1,125 @@
+/* CapyLingo learner profile — original colors, art and badge designs */
+.capy-profile { color:#34483a; min-width:0; }
+.capy-profile-cover { position:relative; min-height:200px; overflow:hidden; border:2px solid #dceabf; border-radius:24px; padding:30px 24px; background:linear-gradient(115deg,#e7f4d9,#f8f3d8); display:flex; align-items:center; }
+.capy-cover-content { position:relative; z-index:1; width:65%; min-width:0; }
+.capy-profile-kicker { font-size:10px; font-weight:900; letter-spacing:.9px; color:#62884d; }
+.capy-profile-cover h1 { font-family:var(--font-fredoka,sans-serif); color:#376c2a; font-size:clamp(25px,4vw,37px); line-height:1.15; font-weight:650; margin:9px 0; overflow-wrap:anywhere; }
+.capy-profile-cover p { color:#63794e; font-size:15px; }
+.capy-cover-tags { display:flex; flex-wrap:wrap; gap:7px; margin-top:20px; }
+.capy-cover-tags span { display:flex; align-items:center; gap:5px; background:#ffffffbb; border:1px solid #cfe2bd; padding:7px 9px; border-radius:30px; color:#49743d; font-weight:800; font-size:11px; }
+.capy-profile-mascot { position:absolute; right:14px; bottom:9px; width:38%; height:88%; background:url("/capybara.svg") center bottom/contain no-repeat; animation:capy-profile-wiggle 3s ease-in-out infinite; }
+.capy-cover-decoration { position:absolute; right:-35px; top:-58px; width:245px; height:245px; border:34px solid #cde7ad65; border-radius:50%; pointer-events:none; }
+.capy-profile-section { margin:26px 0 0; }
+.capy-profile-heading { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:12px; }
+.capy-profile-heading h2 { color:#34483a; font-family:var(--font-fredoka,sans-serif); font-size:22px; font-weight:600; }
+.capy-profile-heading > span { color:#6c8b5c; font-size:12px; font-weight:800; }
+.capy-stat-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+.capy-stat-tile { display:flex; align-items:center; gap:11px; border:2px solid #e1eadc; border-radius:15px; background:#fff; padding:14px 11px; min-width:0; }
+.capy-stat-tile strong { font-size:21px; color:#34483a; line-height:1.2; }
+.capy-stat-tile p { font-size:12px; color:#70816e; margin-top:3px; line-height:1.3; }
+.capy-badge-icon { display:grid; place-items:center; width:45px; height:45px; border-radius:12px; flex-shrink:0; }
+.capy-badge-icon.green { color:#4d963a; background:#e6f4dc; }
+.capy-badge-icon.gold { color:#b98216; background:#fff0c5; }
+.capy-badge-icon.peach { color:#d96446; background:#ffe4d8; }
+.capy-badge-icon.purple { color:#8c64c0; background:#eee4fc; }
+.capy-badge-icon.blue { color:#4888c6; background:#e0efff; }
+.capy-achievement-list { display:grid; gap:10px; }
+.capy-achievement-row { display:flex; align-items:center; gap:13px; border:2px solid #e3eadd; border-radius:17px; background:#fff; padding:14px; }
+.capy-achievement-row.capy-earned { border-color:#c7e3b5; }
+.capy-achievement-icon { width:58px; height:62px; border-radius:14px; box-shadow:inset 0 -5px 0 #0000000a; }
+.capy-achievement-meta { flex:1; min-width:0; }
+.capy-achievement-title { display:flex; justify-content:space-between; align-items:center; gap:7px; }
+.capy-achievement-title h3 { font-size:17px; font-weight:600; color:#34483a; }
+.capy-achievement-title span { display:flex; align-items:center; gap:4px; font-size:11px; color:#60894d; font-weight:900; white-space:nowrap; }
+.capy-achievement-meta p { font-size:12px; color:#758370; margin:5px 0 9px; }
+.capy-achievement-track { height:10px; overflow:hidden; border-radius:99px; background:#e7eee3; }
+.capy-badge-progress { height:100%; border-radius:99px; transition:width .3s ease; background:#88bb5d; }
+.capy-badge-progress.gold { background:#e5ba49; }
+.capy-badge-progress.peach { background:#f29472; }
+.capy-badge-progress.blue { background:#80b8ea; }
+.capy-community { background:#f7faf2; padding:18px; border:2px solid #e0ead8; border-radius:18px; }
+.capy-community > p { color:#6b8064; font-size:13px; line-height:1.5; }
+.capy-community-avatars { display:flex; gap:8px; margin:15px 0; }
+.capy-community-avatar { width:42px;height:42px; display:grid;place-items:center; border-radius:50%; background:#d8eacd; color:#47763a; font-weight:900; border:2px solid #fff; }
+.avatar-tone-1 { background:#f9d9bb; color:#9c5e3a; }
+.avatar-tone-2 { background:#e0e8fb; color:#4d6da7; }
+.avatar-tone-3 { background:#ecdffa; color:#8764aa; }
+.capy-community-button { display:flex;align-items:center;justify-content:space-between; gap:10px; width:100%; background:#fff; color:#438c32; padding:11px 13px; border:2px solid #d6e6cb; border-bottom-width:4px; border-radius:12px; font-weight:900; }
+.capy-community-button:hover { background:#eaf4e3; }
+.capy-community-note { margin-top:12px; font-size:11px!important; }
+@keyframes capy-profile-wiggle {0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(3deg) translateY(-5px)}}
+@media(max-width:600px) {
+ .capy-profile-cover{min-height:175px;padding:20px 14px;}
+ .capy-profile-mascot{right:4px;width:35%;height:82%;}
+ .capy-cover-content{width:68%;}
+ .capy-stat-tile{padding:10px 7px;gap:7px;}
+ .capy-stat-tile .capy-badge-icon{width:35px;height:35px;}
+ .capy-stat-tile strong{font-size:18px;}
+ .capy-stat-tile p{font-size:11px;}
+ .capy-profile-heading h2{font-size:20px;}
+ .capy-achievement-row{gap:9px;padding:10px;}
+ .capy-achievement-icon{width:46px;height:52px;}
+}
+@media(prefers-reduced-motion:reduce){.capy-profile-mascot{animation:none;}}
+
+/* Illustrated profile and avatar studio */
+.capy-art {display:inline-block; width:100%;height:100%;background-position:center;background-repeat:no-repeat;background-size:contain;flex-shrink:0;}
+.capy-profile-cover{padding-top:48px}
+.capy-profile-mascot{background-image:none; width:39%;height:82%;bottom:8px;}
+.capy-avatar-edit{position:absolute;right:12px;top:10px;z-index:2;display:flex;align-items:center;gap:6px;padding:6px 9px;background:#fff9;border:1px solid #8fa88c;border-radius:9px;color:#42633c;font-size:11px;font-weight:900;}
+.capy-profile-identity{padding:14px 2px 17px; border-bottom:2px solid #dfe9d9;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+.capy-profile-identity p{font-size:12px;color:#778477;}
+.capy-profile-identity button{color:#438c32;font-size:12px;font-weight:900;margin-right:12px;}
+.capy-badge-icon .capy-art{width:34px;height:34px;}
+.capy-achievement-icon{width:61px;height:70px;display:flex;flex-direction:column;gap:1px;justify-content:center;border:2px solid #0000000e;box-shadow:inset 0 -5px 0 #00000018;}
+.capy-achievement-icon .capy-art{width:40px;height:40px;}
+.capy-achievement-icon small{font-size:8px;font-weight:900;}
+.capy-achievement-icon.green{background:linear-gradient(140deg,#d6f89e,#8bc948);color:#386723;}
+.capy-achievement-icon.gold{background:linear-gradient(140deg,#fff1a2,#f4ba45);color:#8b5817;}
+.capy-achievement-icon.peach{background:linear-gradient(140deg,#ffce95,#f28770);color:#8b4330;}
+.capy-achievement-icon.blue{background:linear-gradient(140deg,#d1edff,#7cb8e9);color:#244f80;}
+.capy-social-tabs{display:flex;gap:6px;border-bottom:2px solid #dce9d4;margin-bottom:12px;}
+.capy-social-tabs button{flex:1;padding:9px;font-size:13px;font-weight:900;color:#69806a;border-bottom:3px solid transparent;}
+.capy-social-tabs button[aria-pressed=true]{color:#3c8e32;border-color:#76b750;}
+.capy-social-art{display:flex;justify-content:center;margin:8px 0 12px;}
+.capy-social-art .capy-art{width:30%;height:90px;animation:capy-social-float 3s ease-in-out infinite;}
+.capy-social-art .capy-art:nth-child(2){animation-delay:.3s;}
+.capy-social-art .capy-art:nth-child(3){animation-delay:.6s;}
+.capy-add-friends{margin-top:18px;}
+.capy-community-button{margin:8px 0;justify-content:flex-start;}
+.capy-community-button svg:last-child{margin-left:auto;}
+.capy-friend-list{display:grid;gap:8px;margin:12px 0;}
+.capy-friend-list input{width:100%;padding:9px;border:2px solid #d6e6cb;background:#fff;border-radius:10px;color:#34483a;}
+.capy-friend{display:flex;align-items:center;gap:9px;background:#fff;padding:7px;border-radius:10px;font-size:13px;}
+.capy-friend .capy-art{width:42px;height:42px;}
+.capy-friend button{margin-left:auto;color:#418533;font-size:11px;font-weight:900;padding:6px;border:1px solid #d6e6cb;border-radius:6px;}
+.capy-avatar-overlay{position:fixed;inset:0;z-index:150;background:#21392388;display:grid;place-items:center;padding:15px;overflow:auto;}
+.capy-avatar-dialog{position:relative;width:min(100%,460px);max-height:94vh;overflow:auto;background:white;color:#34483a;border-radius:23px;padding:22px;box-shadow:0 12px 0 #24382344;}
+.capy-avatar-dialog h2{font-size:25px;font-family:var(--font-fredoka,sans-serif);font-weight:650;margin:0 30px 4px 0;}
+.capy-avatar-dialog p{font-size:13px;color:#6f806c;}
+.capy-avatar-dialog h3{font-size:14px;font-weight:900;margin:13px 0 7px;}
+.capy-avatar-close{position:absolute;top:12px;right:12px;padding:4px;}
+.capy-avatar-preview{height:145px;display:grid;place-items:center;border-radius:15px;margin-top:12px;}
+.capy-avatar-preview .capy-art{width:150px;height:135px;animation:capy-social-float 2.6s ease-in-out infinite;}
+.capy-pose-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;}
+.capy-pose-grid button{min-width:0;border:2px solid #e1eadc;border-radius:9px;padding:3px 1px;display:grid;justify-items:center;font-size:10px;text-transform:capitalize;font-weight:800;}
+.capy-pose-grid .capy-art{width:100%;height:47px;}
+.capy-pose-grid button[aria-pressed=true],.capy-color-grid button[aria-pressed=true]{border-color:#4f9c3b;box-shadow:0 2px 0 #4f9c3b;}
+.capy-color-grid{display:flex;gap:9px;}
+.capy-color-grid button{width:36px;height:36px;border:2px solid #dce6d8;border-radius:50%;display:grid;place-items:center;color:#3b7530;}
+.capy-save-avatar{width:100%;margin-top:16px;}
+@keyframes capy-social-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media(prefers-reduced-motion:reduce){.capy-social-art .capy-art,.capy-avatar-preview .capy-art{animation:none;}}
+
+.capy-achievement-row .medal-art{display:block;width:68px;height:72px;flex:none;overflow:visible}
+.capy-achievement-row .medal-symbol{transform-origin:36px 34px;transition:transform .2s ease-out}
+.capy-achievement-row .capy-achievement-meta p{font-size:14px;line-height:1.35}
+.capy-achievement-row .capy-achievement-title span{font-size:13px}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .capy-achievement-row:hover .medal-symbol{transform:translateY(-2px) rotate(-6deg) scale(1.06)}
+}
+@media(max-width:520px){
+ .capy-achievement-row .medal-art{width:51px;height:56px}
+ .capy-achievement-row .capy-achievement-title{flex-wrap:wrap;gap:3px}
+ .capy-achievement-row .capy-achievement-meta p{font-size:13px}
+}

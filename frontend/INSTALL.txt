@@ -1,0 +1,14 @@
+CapyLingo vivid upgrade (frontend only)
+Extract into frontend/, not the project root.
+These files update the home page, trail styles, profile panel and SVG artwork.
+Keep your existing globals.css, capy-theme.css, layout.tsx, original capybara.svg,
+lesson page, audio helpers, API module, backend and database.
+
+In app/layout.tsx, check that you have this CSS import, only once:
+  import "./capy-characters.css";
+
+Test Learn, Quests, Shop, Leaderboard, Profile, and a lesson.
+Quests reads the existing daily_xp and daily_goal fields. Shop refill calls
+the existing hearts/refill endpoint. Paid features are placeholders.
+Mood, avatar and demo follows are browser-local. XP, streaks, hearts, progress
+and leaderboard data stay on the existing backend.

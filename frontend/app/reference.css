@@ -1,0 +1,278 @@
+/* Desktop geometry measured from the supplied recording. */
+body:has(.capy-trail-dashboard),.capy-trail-dashboard {background:white;color:#3c3c3c}
+.capy-trail-dashboard {--rail:256px;--cards:368px;--gap:48px;--line:#e5e5e5;--sky:#1cb0f6;--primary:#58cc02;--primary-dark:#58a700;font-family:var(--font-nunito),sans-serif}
+.capy-trail-dashboard :is(h1,h2,h3,button,.brand){font-family:inherit;font-weight:900}
+.capy-trail-dashboard .sidebar{width:var(--rail);padding:0 16px 20px;background:white;border-right:2px solid var(--line);box-shadow:none;overflow:auto;z-index:40}
+.sidebar .brand-lockup{flex:none;margin:0;height:100px;padding:0;display:flex;align-items:center}
+.sidebar .brand-lockup .brand{display:flex;margin:0;color:#58b900;font:600 29px var(--font-fredoka);gap:6px;letter-spacing:-1px}
+.sidebar .brand-lockup .brand-tagline{display:none!important}
+.sidebar nav{gap:8px}
+.capy-trail-dashboard .sidebar .nav-item{padding:8px 12px;gap:18px;min-height:54px;border-radius:12px;color:#777;background:white;border:2px solid transparent;text-transform:uppercase;font-size:15px;letter-spacing:.7px;box-shadow:none;transform:none}
+.capy-trail-dashboard .sidebar .nav-item:hover{background:#f7f7f7}
+.capy-trail-dashboard .sidebar .nav-active{background:#ddf4ff;border-color:#84d8ff;color:var(--sky)}
+.sidebar nav .nav-item .nav-icon{width:36px;height:34px;background:var(--icon) center/contain no-repeat!important;mix-blend-mode:multiply;border-radius:0}
+.sidebar .nav-icon>*{display:none}
+.nav-icon.learn{--icon:url(./art/learn.png)}
+.nav-icon.practice{--icon:url(./art/practice.png)}
+.nav-icon.leaderboard{--icon:url(./art/leaderboard.png)}
+.nav-icon.quests{--icon:url(./art/quests.png)}
+.nav-icon.shop{--icon:url(./art/shop.png)}
+.nav-icon.profile{--icon:url(./art/profile.png)}
+.nav-icon.settings{--icon:url(./art/settings.png)}
+.chess,.more-menu,.courses button,.conversation,.capy-trail-dashboard .right-panel .info-card{border:2px solid var(--line);border-radius:16px;background:white;padding:18px;box-shadow:none}
+.chess{margin-top:16px;text-align:center;font-weight:900}
+.chess i{display:block;height:56px;background:url(./art/knights.png) center/contain no-repeat}
+.chess p{font-size:14px;font-weight:600;margin:10px 0}
+.dismiss-menu{position:fixed;inset:0;background:transparent;border:0}
+.more-menu{position:fixed;left:calc(var(--rail) - 12px);bottom:28px;width:270px;padding:10px 0;z-index:1}
+.more-menu button{display:block;background:white;border:none;width:100%;text-align:left;padding:14px 18px;text-transform:uppercase;color:#555}
+.more-menu button:hover,.courses button:hover,.conversation:hover{background-color:#f7f7f7}
+.capy-trail-dashboard .main-area{margin-left:var(--rail);padding:0 24px}
+.capy-trail-dashboard .dashboard-grid{display:grid;grid-template-columns:minmax(0,546px) var(--cards);gap:var(--gap);max-width:962px;margin:0 auto;padding:0;align-items:start}
+.capy-trail-dashboard .content-area{padding-top:26px;min-width:0}
+.capy-trail-dashboard .topbar{width:var(--cards);max-width:100%;margin:0 auto -96px;left:auto;transform:translateX(min(297px,calc((100vw - var(--rail) - 68px - var(--cards))/2)));height:96px;background:white;padding:0 12px;border:0;box-shadow:none;gap:16px}
+.topbar .language{background:white url(./art/course0.png) left center/32px auto no-repeat;padding:7px 2px 7px 42px;border:0;color:#555}
+.topbar .stats{flex:1;justify-content:space-between;gap:6px}
+.topbar .stats .stat{background:none;padding:0;border:none;font-size:16px;gap:6px;box-shadow:none}
+.topbar .blue .game-art{background-image:url(./art/jewel.png)!important}
+.topbar .red .game-art{background-image:url(./art/heart.png)!important}
+.capy-trail-dashboard .right-panel{position:sticky;top:min(100px,calc(100vh - 660px));margin-top:100px;display:flex;flex-direction:column;gap:18px}
+.right-panel .info-card{margin:0!important}
+.right-panel .info-card h3{font-size:20px;color:#3c3c3c;margin:0 0 18px}
+.right-panel .info-card p,.league-summary,.friends-card{font-size:17px;line-height:1.5;color:#777;font-weight:600}
+.right-panel .info-card button,.chess button,.review-button{float:right;color:var(--sky);font-size:14px;text-transform:uppercase;letter-spacing:.6px;background:none;border:none;padding:3px 0}
+.chess button,.friends-card button{float:none;display:block;margin:auto}
+.super-badge{display:inline-block;background:linear-gradient(115deg,#02cea7,#4649ec,#d544ef);padding:3px 9px;border-radius:8px;color:white;font-size:13px;font-weight:1000;transform:skew(-10deg);vertical-align:middle}
+.upgrade{position:relative}
+.upgrade:after{content:"";position:absolute;right:16px;top:20px;width:95px;height:117px;background:url(/capy-art/celebrate.svg) center/contain no-repeat}
+.upgrade h3{margin:15px 0!important}
+.upgrade p{max-width:73%;margin:0}
+.right-panel .upgrade button{background:#404bff;color:white;border-radius:14px;box-shadow:0 4px #3024c5;width:100%;padding:15px 0;margin:24px 0 6px}
+.league-summary{background:url(/capy-art/read.svg) 14px center/36px auto no-repeat;padding:8px 0 8px 78px}
+.league-summary strong{display:block;color:#ffb800}
+.info-card .vivid-quest{border:0;background:none;padding:0}
+.info-card .vivid-quest h3{font-size:15px;margin:0}
+.info-card .vivid-quest p{font-size:12px;margin:3px 0}
+.friends-card{text-align:center}
+.friends-card i{display:block;background:url(./art/friends.png) center/contain no-repeat;height:175px}
+.capy-trail-dashboard .trail-welcome,.trail-track,.trail-step-info,.trail-unit-banner p,.mobile-status{display:none!important}
+.capy-trail-dashboard .trail-unit{--unit:#58cc02;--edge:#46a302;background:white;border:0;box-shadow:none;margin:0;padding:0;overflow:visible}
+.capy-trail-dashboard .vivid-unit-1{--unit:#b36be2;--edge:#8b49b6}
+.capy-trail-dashboard .vivid-unit-2{--unit:#00ac91;--edge:#00866f}
+.capy-trail-dashboard .path-header{position:sticky;top:18px;z-index:5;padding:16px;min-height:96px;background:var(--unit);border:0;border-radius:15px;box-shadow:0 -20px white}
+.path-header .trail-unit-label{font-size:16px;letter-spacing:0;color:#ffffffbd}
+.path-header h2{font-size:24px;font-weight:900;margin:8px 0 0;color:white}
+.path-header .trail-guide-button{display:flex;align-items:center;gap:8px;padding:14px 12px;color:white;background:transparent;border:2px solid var(--edge);border-bottom-width:5px;border-radius:15px;font-size:14px;text-transform:uppercase;letter-spacing:.7px}
+.capy-trail-dashboard .trail-walk{background:white;padding:12px 0 50px}
+.unit-divider{display:flex;align-items:center;gap:16px;color:#afafaf;font-weight:900;margin:25px 0 60px}
+.unit-divider:before,.unit-divider:after{content:"";height:2px;background:#eee;flex:1}
+.trail-unit:first-of-type .unit-divider{display:none}
+.capy-trail-dashboard .trail-walk .trail-step{display:flex;justify-content:center;padding:0;min-height:86px}
+.trail-walk .trail-node-wrap{transform:translateX(var(--shift,0))}
+.trail-phase-1,.trail-phase-2{--shift:-45px}
+.trail-phase-1{margin-bottom:118px}
+.trail-walk .trail-node{width:80px;height:80px;padding:5px;background:none}
+.trail-walk .trail-node-face{width:70px;height:64px;border:0;background:#e5e5e5;color:#afafaf;box-shadow:0 8px #b7b7b7}
+.trail-walk .trail-completed .trail-node{background:transparent!important}
+.trail-walk .trail-completed .trail-node-face,.trail-walk .trail-available .trail-node-face{background:linear-gradient(135deg,transparent 20%,#ffffff30 20% 35%,transparent 35% 48%,#ffffff30 48% 68%,transparent 68%),var(--unit);color:white;box-shadow:0 8px var(--edge)}
+.trail-walk .trail-completed.trail-phase-1{--unit:#ffc800;--edge:#e5a400}
+.trail-walk .trail-available{margin-top:38px}
+.trail-walk .trail-start-label{top:-41px;background:var(--unit);color:white;font-size:16px;box-shadow:none;padding:11px 16px;border:2px solid white;pointer-events:none}
+.trail-start-label:after{content:"";position:absolute;width:12px;height:12px;bottom:-5px;left:calc(50% - 6px);transform:rotate(45deg);background:inherit}
+.trail-walk .vivid-path-character,.bonus-chest{position:absolute;top:90px;left:62%;width:122px;height:136px;background-position:center;background-size:contain;background-repeat:no-repeat}
+.bonus-chest{left:calc(50% - 110px);width:82px;height:102px;top:96px;background-image:url(./art/chest.png)!important}
+.trail-walk .trail-milestone{display:flex;justify-content:center;background:none;border:0;padding:0;margin:20px auto}
+.trail-milestone>div:nth-child(2),.trail-walk .vivid-milestone-capy{display:none}
+
+.capy-trail-dashboard .section-panel,.capy-trail-dashboard .vivid-page{background:white;border:0;box-shadow:none;padding:0}
+[data-page="Practice"] .section-panel{text-align:left}
+.section-panel h2,.vivid-page h2,.courses h2{font-size:24px;margin:0 0 22px}
+.rewind,.vivid-page .shop-hero{background:linear-gradient(160deg,#063932,#0b245f 55%,#412066);color:white;border-radius:17px;padding:24px;margin-bottom:32px}
+.rewind{position:relative;min-height:315px;overflow:hidden;padding-right:34%}
+.rewind:after{content:"";position:absolute;right:0;bottom:0;height:100%;width:31%;background:url(/capy-art/sport.svg) right bottom/100% 100% no-repeat;background-size:contain;background-position:center}
+.rewind h2{color:white;margin:10px 0}
+.section-panel .rewind p{color:white;font-size:18px}
+.review-button{position:absolute;bottom:26px;left:24px;background:white;color:#312477;border-radius:12px;padding:12px 20px;text-decoration:none;box-shadow:0 4px #ccc}
+.conversation{display:block;width:100%;text-align:left;font-size:18px;margin-bottom:18px;padding:24px 22% 24px 18px;background:white url(./art/mic.png) right bottom/auto 90% no-repeat;box-shadow:0 2px var(--line)}
+.conversation p{font-weight:600;margin:10px 0 0;color:#777}
+.conversation.listen{background-image:url(./art/listen.png)}
+.shop-hero .game-art{background-image:url(/capy-art/celebrate.svg)!important;display:block}
+.vivid-page .shop-hero h1{color:white;font-size:24px}
+.vivid-page .vivid-shop-row{background:white;border:0;border-top:2px solid var(--line);border-radius:0;padding:24px 12px}
+.vivid-league-emblem{background-image:url(./art/bronze.png)!important}
+.capy-trail-dashboard .capy-profile-cover{min-height:225px;background-color:#d8eef7;border-radius:16px}
+.capy-profile .capy-cover-content,.capy-profile .capy-cover-decoration{display:none}
+.capy-profile .capy-profile-mascot{left:50%;right:auto;transform:translateX(-50%);animation:none}
+.capy-profile .capy-stat-tile,.capy-profile .capy-profile-section{box-shadow:none;background:white}
+.capy-profile .capy-achievement-track span{background:#ffc800}
+[data-page="Courses"] .right-panel,[data-page="Courses"] .topbar{display:none}
+[data-page="Courses"] .content-area{grid-column:1/-1;padding:38px}
+.courses>div{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:42px}
+.courses button{min-height:216px;font-size:17px}
+.courses small{display:block;margin-top:12px;color:#777;font-weight:600}
+.courses i{display:block;margin:auto auto 16px;height:66px;background:center/contain no-repeat}
+.courses button:nth-child(1) i{background-image:url(./art/course0.png)}
+.courses button:nth-child(2) i{background-image:url(./art/course1.png)}
+.courses button:nth-child(3) i{background-image:url(./art/course2.png)}
+.courses button:nth-child(4) i{background-image:url(./art/course3.png)}
+.courses button:nth-child(5) i{background-image:url(./art/course4.png)}
+.courses button:nth-child(6) i{background-image:url(./art/course5.png)}
+.courses button:nth-child(7) i{background-image:url(./art/course6.png)}
+.courses button:nth-child(8) i{background-image:url(./art/course7.png)}
+.loading-screen .mascot{background:url(/capy-art/listen.svg) center/contain no-repeat!important;width:155px;height:200px}
+@media(max-width:1170px){
+.sidebar .brand-lockup .brand{font-size:0;gap:0}
+.capy-trail-dashboard{--rail:88px;--cards:330px;--gap:32px}
+.capy-trail-dashboard .sidebar{padding:20px 10px}
+.sidebar .brand-lockup{justify-content:center;height:75px}
+.sidebar .nav-item span:last-child,.chess{display:none}
+.capy-trail-dashboard .sidebar .nav-item{justify-content:center}
+.capy-trail-dashboard .topbar{transform:translateX(min(289px,calc((100vw - var(--rail) - 68px - var(--cards))/2)))}
+.capy-trail-dashboard .dashboard-grid{max-width:908px}
+}
+@media(max-width:910px){
+.capy-trail-dashboard .dashboard-grid{display:block;max-width:546px}
+.capy-trail-dashboard .right-panel{display:none}
+.capy-trail-dashboard .topbar{display:flex;transform:none;width:100%;max-width:546px;margin:auto;height:64px}
+[data-page="Courses"] .topbar{display:none}
+.capy-trail-dashboard .path-header{top:64px}
+.mobile-status{display:block}
+.courses>div{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+[data-page="Courses"] .content-area{padding:16px 0}
+}
+@media(max-width:700px){
+.capy-trail-dashboard{--rail:0px}
+.capy-trail-dashboard .main-area{margin:0;padding:0 14px 100px}
+.capy-trail-dashboard .sidebar{position:fixed;inset:auto 0 0;width:100%;height:70px;padding:6px 3px;border-top:2px solid #eee;overflow:visible}
+.sidebar .brand-lockup{display:none}
+.capy-trail-dashboard .sidebar nav{display:flex;flex-direction:row;gap:0;width:100%}
+.capy-trail-dashboard .sidebar .nav-item{padding:2px;min-width:0}
+.sidebar nav .nav-item .nav-icon{display:grid;width:28px}
+.more-menu{left:auto;right:10px;bottom:74px}
+.path-header .trail-guide-button span{display:none}
+.path-header h2{font-size:19px}
+.capy-trail-dashboard .topbar{padding:0;gap:10px}
+.topbar .stats .stat{font-size:14px;gap:2px}
+.capy-trail-dashboard .topbar .game-art{width:20px;height:20px}
+.trail-walk .vivid-path-character{display:block;width:84px}
+.courses button{padding:6px;min-height:160px}
+}
+
+.capy-trail-dashboard .sidebar{scrollbar-width:none}
+
+.super-badge:before{content:"CAPY+"}
+.sidebar .brand-lockup .brand-mascot{background-size:contain!important}
+
+/* Keep the shell stationary while the selected view changes. */
+@media(prefers-reduced-motion:no-preference){
+  @keyframes view-in{from{opacity:.45;transform:translateY(6px)}to{opacity:1;transform:none}}
+  @keyframes menu-in{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+  .capy-trail-dashboard .content-area{animation:view-in 165ms cubic-bezier(.2,.75,.25,1)}
+  .more-menu,.trail-guide-modal,.vivid-streak-pop{animation:menu-in 140ms ease-out}
+  .capy-trail-dashboard .sidebar .nav-item{transition:background-color 125ms,border-color 125ms,color 125ms,transform 110ms}
+  .capy-trail-dashboard .sidebar .nav-item:active{transform:scale(.965)}
+  .capy-trail-dashboard .sidebar .nav-icon{transition:transform 150ms ease-out}
+  .capy-trail-dashboard .nav-active .nav-icon{transform:scale(1.06)}
+  .trail-walk .trail-node:not(:disabled),.review-button,.conversation,.courses button,.upgrade button,.trail-guide-button{transition:transform 140ms cubic-bezier(.2,.8,.25,1),background-color 140ms,filter 140ms}
+  .trail-walk .trail-node:not(:disabled):hover{transform:translateY(-2px);filter:brightness(1.05)}
+  .trail-walk .trail-node:not(:disabled):active,.review-button:active,.conversation:active,.courses button:active,.upgrade button:active,.trail-guide-button:active{transform:translateY(3px);transition-duration:60ms}
+}
+.capy-trail-dashboard :is(button,a){touch-action:manipulation}
+.capy-trail-dashboard :focus-visible{outline:3px solid #1cb0f6;outline-offset:3px}
+
+.capy-trail-dashboard .path-header.vivid-unit-0{--unit:#58cc02;--edge:#46a302}
+.capy-trail-dashboard .path-header{background-color:var(--unit);transition:background-color 320ms ease-in-out}
+.capy-trail-dashboard .path-header .trail-guide-button{transition:border-color 320ms ease-in-out,transform 140ms ease}
+@media(prefers-reduced-motion:reduce){.capy-trail-dashboard .path-header,.capy-trail-dashboard .path-header .trail-guide-button{transition:none}}
+.topbar .course-menu-trigger>span:last-of-type{display:block;position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.topbar .course-menu-trigger{padding:3px;gap:4px}
+.topbar .course-menu-trigger .course-flag{display:inline-flex;width:32px;height:25px}
+.topbar .course-menu-trigger .course-flag span{display:block}
+.topbar .course-menu-trigger .course-flag svg{width:100%;height:100%}
+.capy-trail-dashboard .topbar{gap:10px;padding-inline:4px}
+
+/* Paired mascots stay outside the lesson tap targets. */
+.trail-walk .trail-node {position:relative}
+.trail-walk .trail-start-label {pointer-events:auto;cursor:pointer}
+.trail-walk .trail-node:focus-visible {outline-offset:5px}
+.capy-trail-dashboard .trail-walk .vivid-path-character {
+  display:block;pointer-events:none;width:clamp(88px,24%,130px);
+  height:128px;left:64%;top:68px;transform-origin:center bottom;
+}
+.capy-trail-dashboard .trail-walk .vivid-alt-character {
+  left:2%;top:42px;animation-delay:-1.3s;
+}
+.trail-walk .trail-phase-3 {--shift:16px}
+.trail-walk .trail-step .trail-node-face {width:74px;height:68px}
+.trail-walk .trail-step .trail-node {width:84px;height:84px}
+.capy-trail-dashboard .trail-walk .trail-step {min-height:94px}
+.trail-walk .trail-phase-1 {margin-bottom:124px}
+.trail-walk .bonus-chest {top:104px}
+.trail-walk .trail-available {margin-top:48px}
+.trail-walk .trail-step {scroll-margin-top:180px}
+@media(max-width:700px){
+  .capy-trail-dashboard .trail-walk .vivid-path-character {width:25%;height:96px;left:71%;top:92px}
+  .capy-trail-dashboard .trail-walk .vivid-alt-character {left:0;top:74px}
+  .trail-walk .trail-phase-2 {--shift:-22px}
+  .trail-walk .bonus-chest {left:calc(50% - 78px);width:72px}
+  .path-header .trail-unit-label {font-size:13px}
+}
+@media(min-width:911px){
+  .capy-trail-dashboard .right-panel {top:100px}
+  .capy-trail-dashboard .info-card .vivid-quest p {font-size:14px}
+  .capy-trail-dashboard .info-card .vivid-quest h3 {font-size:16px}
+}
+
+/* Shared colors for the sticky banner, lesson buttons and jump labels. */
+.capy-trail-dashboard :is(.path-header,.trail-unit).vivid-unit-0{--unit:#58cc02;--edge:#46a302}
+.capy-trail-dashboard :is(.path-header,.trail-unit).vivid-unit-1{--unit:#ce82ff;--edge:#a568cc}
+.capy-trail-dashboard :is(.path-header,.trail-unit).vivid-unit-2{--unit:#00c4a2;--edge:#009b81}
+.capy-trail-dashboard :is(.path-header,.trail-unit).vivid-unit-3{--unit:#58cc02;--edge:#46a302}
+.capy-trail-dashboard :is(.path-header,.trail-unit).vivid-unit-4{--unit:#1cb0f6;--edge:#1899d6}
+.capy-trail-dashboard :is(.path-header,.trail-unit).vivid-unit-5{--unit:#ff86d0;--edge:#d75fa6}
+.capy-trail-dashboard :is(.path-header,.trail-unit).vivid-unit-6{--unit:#58cc02;--edge:#46a302}
+.capy-trail-dashboard :is(.path-header,.trail-unit).vivid-unit-7{--unit:#ff9600;--edge:#d77f00}
+.capy-trail-dashboard :is(.path-header,.trail-unit).vivid-unit-8{--unit:#ff4b4b;--edge:#ea2b2b}
+.capy-trail-dashboard :is(.path-header,.trail-unit).vivid-unit-9{--unit:#58cc02;--edge:#46a302}
+.capy-trail-dashboard .path-header{transition:background-color 260ms ease-in-out}
+.path-header .back-to-lesson{position:absolute;right:0;top:calc(100dvh - 98px);display:grid;place-items:center;width:52px;height:52px;border-radius:16px;border:2px solid #e5e5e5;border-bottom-width:5px;background:white;color:#1cb0f6;cursor:pointer}
+.back-to-lesson svg{stroke-width:4}
+.trail-walk .jump-label{background:white;border:2px solid #e5e5e5;color:var(--edge);font-size:15px;border-radius:13px;padding:10px 13px;top:-46px}
+.trail-walk .jump-label:after{border-right:2px solid #e5e5e5;border-bottom:2px solid #e5e5e5;bottom:-8px}
+.trail-walk .trail-available:has(.jump-label) .trail-node{background:transparent!important}
+.trail-walk .trail-available:has(.jump-label) .trail-node-face{background:var(--unit)}
+.trail-walk .trail-available:has(.jump-label) svg{stroke-width:4}
+.trail-walk .trail-locked .trail-node-face svg{fill:#afafaf}
+.trail-walk .trail-locked .trail-node-face{background:#e5e5e5;box-shadow:0 8px #c9c9c9}
+.trail-walk .trail-milestone .trail-milestone-icon{display:grid;place-items:center;background:#e5e5e5;color:#afafaf;border-radius:50%;width:74px;height:68px;box-shadow:0 8px #c9c9c9}
+.trail-walk .trail-milestone .trail-milestone-icon.earned{background:#ffc800;color:white;box-shadow:0 8px #e5a400}
+.trail-walk.bend-right :is(.trail-phase-1,.trail-phase-2){--shift:45px}
+.trail-walk.bend-right .trail-phase-3{--shift:-16px}
+.trail-walk.bend-right .bonus-chest{left:calc(50% + 28px)}
+.capy-trail-dashboard .trail-walk.bend-right .vivid-path-character{left:12%}
+.capy-trail-dashboard .trail-walk.bend-right .vivid-alt-character{left:auto;right:2%}
+.capy-trail-dashboard .trail-unit:has(+ .next-section){padding-bottom:42px}
+@media(max-width:910px){.path-header .back-to-lesson{top:calc(100dvh - 218px);width:44px;height:44px}}
+@media(max-width:700px){
+  .trail-walk.bend-right .trail-phase-2{--shift:22px}
+  .trail-walk.bend-right .bonus-chest{left:calc(50% + 6px)}
+  .capy-trail-dashboard .trail-walk.bend-right .vivid-path-character{left:4%}
+  .capy-trail-dashboard .trail-walk.bend-right .vivid-alt-character{left:auto;right:0}
+}
+@media(prefers-reduced-motion:reduce){.capy-trail-dashboard .path-header{transition:none}}
+
+.trail-walk .trail-locked .trail-node-face svg:not(.lucide-star){fill:none}
+@media(min-width:911px){.capy-trail-dashboard .trail-walk.bend-right .vivid-alt-character{right:11%}}
+
+.capy-trail-dashboard .next-section{
+  text-align:center;padding:36px 30px 38px;border:2px solid #e5e5e5;
+  border-radius:16px;background:white;margin:0 0 32px;color:#777;
+}
+.next-section>span{display:inline-block;padding:4px 9px;background:#e5e5e5;color:#afafaf;border-radius:6px;font-size:14px;font-weight:900;letter-spacing:.6px}
+.capy-trail-dashboard .next-section h2{display:flex;align-items:center;justify-content:center;gap:12px;color:#777;font-size:24px;margin:14px 0}
+.next-section p{max-width:330px;margin:0 auto 26px;font-size:18px;font-weight:700;line-height:1.6;color:#a9a9a9;text-wrap:balance}
+.next-section button{width:100%;background:white;color:#1cb0f6;border:2px solid #e5e5e5;border-bottom-width:5px;border-radius:16px;height:51px;font-size:15px;letter-spacing:.7px;cursor:pointer}
+.next-section button:hover{background:#f7f7f7}
+.next-section button:active{transform:translateY(2px)}
+.next-section #section-lock{min-height:3.2em}
+@media(max-width:700px){.capy-trail-dashboard .next-section{padding:26px 16px}.next-section p{font-size:16px}}

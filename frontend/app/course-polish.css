@@ -1,0 +1,80 @@
+/* Compact adventure trail, full guidebooks and original course chooser */
+.course-menu{position:relative;z-index:45;}
+.course-menu-trigger{display:flex;align-items:center;gap:8px;padding:5px 8px;border-radius:10px;font-weight:900;color:#34483a;}
+.course-menu-trigger:hover{background:#edf5e6;}
+.course-flag{width:42px;height:30px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;border-radius:5px;box-shadow:0 2px 0 #0001;background:#f0f4e9;overflow:hidden;}
+.course-emoji{font-size:27px;line-height:1;}
+.course-dismiss{position:fixed;inset:0;background:transparent;z-index:1;cursor:default;}
+.course-dropdown{position:absolute;left:0;top:calc(100% + 8px);min-width:220px;background:#fff;border:2px solid #dce6d7;box-shadow:0 8px 24px #263a2922;border-radius:15px;z-index:2;padding:8px;}
+.course-dropdown h3{color:#829176;font-size:11px;font-weight:900;padding:8px;}
+.course-dropdown button{display:flex;align-items:center;gap:12px;padding:12px 8px;width:100%;text-align:left;font-weight:800;border-radius:9px;}
+.course-dropdown button:hover{background:#e5f4dc;}
+.course-dropdown button svg:last-child{margin-left:auto;color:#55a13b;}
+.course-back{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:900;color:#548a40;padding:8px 0;margin-bottom:14px;}
+.course-catalog-intro,.guide-cover{display:flex;align-items:center;gap:15px;padding:22px;border:2px solid #d9e9d2;border-radius:21px;background:linear-gradient(120deg,#e8f5db,#fff9df);margin-bottom:24px;}
+.course-catalog-intro>div,.guide-cover>div{flex:1;min-width:0;}
+.course-catalog-intro .game-art,.guide-cover .game-art{width:34%;height:135px;animation:guide-float 3.2s ease-in-out infinite;}
+.course-kicker{font-size:10px;font-weight:900;letter-spacing:1px;color:#64964a;}
+.course-catalog-intro h1,.guide-cover h1{font-family:var(--font-fredoka,sans-serif);font-size:clamp(25px,4vw,34px);line-height:1.15;margin:5px 0;font-weight:650;color:#365a32;}
+.course-catalog-intro p,.guide-cover p{font-size:14px;color:#617b56;line-height:1.5;}
+.guide-cover h2{font-size:17px;color:#527a42;margin:4px 0 8px;font-weight:800;}
+.course-filter{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:16px;}
+.course-filter label{display:flex;gap:8px;align-items:center;}
+.course-filter label:first-child{flex:1;min-width:150px;border:2px solid #dce6d8;padding:10px;border-radius:12px;background:white;}
+.course-filter input{width:100%;min-width:0;outline:0;background:transparent;}
+.course-speaker{font-size:12px;font-weight:800;}
+.course-speaker select{padding:9px;border:2px solid #dde7d9;border-radius:10px;background:#fff;}
+.course-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;}
+.course-tile{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-height:160px;border:2px solid #dfe7dc;border-bottom-width:5px;padding:14px 5px;border-radius:17px;background:#fff;transition:transform .15s,background .15s;}
+.course-tile .course-flag{width:64px;height:46px;}
+.course-tile .course-emoji{font-size:42px;}
+.course-tile strong{font-weight:900;font-size:15px;}
+.course-tile small{font-size:11px;color:#74836d;text-align:center;}
+.course-tile:hover{transform:translateY(-3px);background:#f8fcf5;}
+.course-active{background:#edf8e2;border-color:#92c779;}
+.course-tag{display:flex;align-items:center;gap:3px;background:#f1f3ee;color:#75836f;border-radius:20px;padding:3px 7px;font-size:10px;font-weight:800;}
+.course-active .course-tag{color:#4a8f32;background:#daedcc;}
+.course-modal-backdrop{position:fixed;inset:0;z-index:150;display:grid;place-items:center;padding:15px;background:#20332180;}
+.course-modal{width:min(420px,100%);position:relative;text-align:center;border-radius:22px;background:white;padding:28px 20px;box-shadow:0 10px 0 #20332133;}
+.course-modal-close{position:absolute;top:12px;right:12px;}
+.course-modal .course-flag{width:75px;height:54px;margin-bottom:12px;}
+.course-modal h2{font-size:24px;font-weight:800;margin-bottom:8px;}
+.course-modal p{font-size:14px;color:#72836b;margin-bottom:18px;}
+.guide-section-title{font-size:22px;font-weight:800;margin:24px 0 12px;color:#34483a;}
+.guide-phrases{display:grid;gap:10px;}
+.guide-phrase{display:flex;align-items:center;text-align:left;gap:12px;width:100%;padding:13px;border:2px solid #dce7d8;border-bottom-width:4px;border-radius:14px;background:#fff;transition:transform .15s;}
+.guide-phrase:hover{background:#f2faef;}
+.guide-phrase:active{transform:translateY(2px);}
+.guide-phrase strong{display:block;font-size:16px;color:#34483a;line-height:1.4;}
+.guide-phrase small{display:block;font-size:13px;color:#778c70;margin-top:3px;}
+.guide-volume{width:42px;height:42px;border-radius:12px;background:#e4f4ff;color:#2c9bd0;display:grid;place-items:center;flex-shrink:0;}
+.guide-tip{padding:20px;border-radius:18px;background:#e9f5ec;border:2px solid #d2e9d8;color:#34483a;margin-bottom:20px;}
+.guide-tip-heading{display:flex;align-items:center;gap:8px;margin-bottom:8px;}
+.guide-tip-heading .game-art{width:57px;height:55px;}
+.guide-tip h3{font-weight:900;font-size:17px;margin:10px 0;}
+.guide-tip>p{font-size:14px;line-height:1.6;color:#517451;}
+.guide-tip table{width:100%;border-collapse:separate;border-spacing:0;background:white;border:1px solid #c8dfcc;border-radius:12px;overflow:hidden;margin:16px 0;}
+.guide-tip th,.guide-tip td{text-align:left;font-size:13px;padding:10px;border-bottom:1px solid #dce9dd;}
+.guide-tip th{background:#cbe8d3;color:#446d49;font-weight:900;}
+.guide-tip tr:last-child td{border-bottom:0;}
+.guide-tip .guide-phrase{margin:8px 0 0;}
+.guide-done{width:100%;}
+/* More breathing room and visible character silhouettes; labels and progress remain accessible. */
+.capy-trail-dashboard .trail-welcome{margin-bottom:18px;}
+.capy-trail-dashboard .trail-welcome h1{font-size:clamp(24px,3vw,31px);}
+.capy-trail-dashboard .trail-walk{padding:22px 10px;}
+.capy-trail-dashboard .trail-step{grid-template-columns:30% 40% 30%;min-height:111px;gap:0;}
+.capy-trail-dashboard .trail-node-wrap{grid-column:2;grid-row:1;}
+.capy-trail-dashboard .trail-step-info{grid-row:1;grid-column:1;text-align:right;padding:4px 8px 4px 0;}
+.capy-trail-dashboard .trail-phase-2 .trail-step-info{grid-column:3;text-align:left;padding-left:5px;}
+.capy-trail-dashboard .trail-track{left:50%;opacity:.24;}
+.capy-trail-dashboard .trail-node{width:91px;height:91px;}
+.capy-trail-dashboard .trail-node-face{width:79px;height:79px;}
+.capy-trail-dashboard .trail-step-info strong{font-size:15px;}
+.capy-trail-dashboard .trail-step-topic{font-size:10px;}
+.capy-trail-dashboard .trail-step-small{font-size:11px;}
+.capy-trail-dashboard .vivid-path-character{grid-column:3;grid-row:1;width:100%;max-width:144px;height:120px;transform-origin:bottom;}
+.capy-trail-dashboard .vivid-alt-character{grid-column:1;}
+@keyframes guide-float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-5px) rotate(3deg)}}
+@media(max-width:700px){.course-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}.course-tile{min-height:140px;}.course-menu-trigger span{display:none;}.course-menu-trigger{padding:3px;}.course-catalog-intro,.guide-cover{padding:14px;gap:5px;}.course-catalog-intro .game-art,.guide-cover .game-art{height:100px;}.guide-tip{padding:12px;}.guide-phrase{padding:9px;}.capy-trail-dashboard .trail-step{grid-template-columns:46% 54%;min-height:106px;}.capy-trail-dashboard .trail-node-wrap{grid-column:1;}.capy-trail-dashboard .trail-step-info,.capy-trail-dashboard .trail-phase-2 .trail-step-info{grid-column:2;text-align:left;padding:5px;}.capy-trail-dashboard .trail-track{left:25%;}.capy-trail-dashboard .trail-node{width:82px;height:82px;}.capy-trail-dashboard .trail-node-face{width:72px;height:72px;}}
+@media(prefers-reduced-motion:reduce){.course-catalog-intro .game-art,.guide-cover .game-art{animation:none;}}

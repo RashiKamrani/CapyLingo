@@ -1,0 +1,67 @@
+/* Independent CapyLingo theme. All artwork is drawn for this project. */
+.capy-trail-dashboard{--primary:#77bd37;--primary-dark:#4c942a;color:#384a3b;}
+.game-art{display:inline-block;width:46px;height:46px;flex-shrink:0;background-position:center;background-repeat:no-repeat;background-size:contain;vertical-align:middle;}
+.capy-trail-dashboard .nav-icon{background:transparent!important;}
+.capy-trail-dashboard .nav-icon .game-art{width:36px;height:36px;}
+.capy-trail-dashboard .nav-item{font-weight:900;letter-spacing:.2px;}
+.capy-trail-dashboard .nav-active{background:#e8f4dd;border-color:#a8d57d;color:#488d2b;}
+.capy-trail-dashboard .topbar .game-art{width:27px;height:27px;}
+.capy-trail-dashboard .card-heading .game-art{width:30px;height:30px;}
+.vivid-unit-0{--unit:#79c63e;--unit-shadow:#4e9729;--unit-light:#dff3cb;}
+.vivid-unit-1{--unit:#17b6a6;--unit-shadow:#0c8579;--unit-light:#ccf5ed;}
+.vivid-unit-2{--unit:#ed8267;--unit-shadow:#c45e4b;--unit-light:#ffe5db;}
+.capy-trail-dashboard .trail-unit-banner{background:var(--unit);border-color:var(--unit-shadow);border-radius:19px;color:white;}
+.capy-trail-dashboard .trail-unit-banner h2{text-shadow:0 1px 0 #0002;}
+.capy-trail-dashboard .trail-walk{background:linear-gradient(#fff,#fdfef9);overflow:hidden;}
+.capy-trail-dashboard .trail-track{opacity:.42;left:26%;width:4px;}
+.capy-trail-dashboard .trail-step{min-height:122px;grid-template-columns:46% 37% 17%;padding:6px 8px;}
+.capy-trail-dashboard .trail-node-face{border-radius:47%;position:relative;overflow:hidden;}
+.capy-trail-dashboard .trail-node-face::before{content:"";position:absolute;width:72%;height:20%;background:#fff2;transform:rotate(-25deg);top:12%;left:-8%;border-radius:99px;}
+.capy-trail-dashboard .trail-node-face svg{position:relative;z-index:1;}
+.capy-trail-dashboard .trail-available .trail-node-face{background:var(--unit);box-shadow:inset 0 -8px 0 var(--unit-shadow);}
+.capy-trail-dashboard .trail-start-label{background:var(--unit-shadow);box-shadow:0 3px 0 var(--unit-light);}
+.capy-trail-dashboard .trail-completed .trail-node-face{background:#f3bf42;box-shadow:inset 0 -8px 0 #d39b27;}
+.capy-trail-dashboard .trail-locked .trail-node-face{background:#e5e9e5;box-shadow:inset 0 -7px 0 #c7cbc7;color:#abb2aa;}
+.vivid-path-character{width:100%;height:107px;align-self:center;justify-self:center;animation:vivid-bounce 3s ease-in-out infinite;}
+.vivid-alt-character{animation:vivid-sway 3.6s ease-in-out infinite;}
+.vivid-muted-character{filter:grayscale(.85);opacity:.58;}
+.vivid-milestone-capy{width:90px;height:80px;margin-left:auto;animation:vivid-sway 3s ease-in-out infinite;}
+.trail-milestone-icon .game-art,.trail-rank-medal .game-art{width:40px;height:40px;}
+.vivid-rail-capy{width:125px;height:116px;animation:vivid-bounce 2.5s ease-in-out infinite;}
+.vivid-streak-pop{position:relative;display:flex;align-items:center;gap:12px;background:#fff4da;border:2px solid #f0d89b;border-radius:14px;padding:12px;margin:12px auto;max-width:450px;}
+.vivid-streak-pop p{font-size:13px;color:#82603a;margin-top:4px;}
+.vivid-streak-pop button{margin-left:auto;align-self:flex-start;}
+.vivid-page{display:grid;gap:18px;min-width:0;}
+.vivid-page > h2{font-size:24px;font-weight:700;}
+.vivid-hero{display:flex;align-items:center;gap:10px;padding:24px;border-radius:22px;color:#fff;min-height:175px;}
+.vivid-hero h1{font-size:30px;line-height:1.13;margin:6px 0;font-weight:700;}
+.vivid-hero p{font-size:13px;line-height:1.4;}
+.vivid-hero .game-art{width:34%;height:130px;animation:vivid-sway 3s ease-in-out infinite;}
+.quests-hero{background:linear-gradient(135deg,#3daaa1,#88ca56);}
+.shop-hero{background:linear-gradient(135deg,#4257a6,#875bc4);}
+.vivid-quest{display:flex;gap:9px;align-items:center;border:2px solid #e1eadd;border-radius:13px;padding:12px;background:#fff;color:#34483a;margin:8px 0;}
+.vivid-quest > div{flex:1;min-width:0;}
+.vivid-quest h3{font-size:14px;font-weight:800;}
+.vivid-quest p{font-size:12px;margin:3px 0;color:#71806b;}
+.vivid-quest .game-art{width:34px;height:34px;}
+.vivid-quest-track{height:12px;border-radius:30px;background:#e8eee4;overflow:hidden;margin-top:8px;}
+.vivid-quest-track span{display:block;height:100%;background:#f3bd4d;border-radius:30px;transition:width .3s;}
+.vivid-shop-row{display:flex;align-items:center;gap:12px;border:2px solid #e2eadc;border-radius:15px;background:#fff;padding:15px;}
+.vivid-shop-row > div{flex:1;min-width:0;}
+.vivid-shop-row h3{font-weight:900;font-size:17px;}
+.vivid-shop-row p,.vivid-shop-row > span{color:#70826d;font-size:12px;}
+.vivid-shop-row .primary-button{padding:8px 12px;min-height:0;font-size:13px;}
+.vivid-league-emblem{width:100px;height:95px;}
+.vivid-mood{background:#f6faf1;border:2px solid #e0eada;border-radius:16px;padding:12px;margin:10px 0;text-align:center;}
+.vivid-mood h3{font-weight:800;}
+.vivid-mood .mood-preview{width:95px;height:85px;}
+.vivid-mood-options{display:flex;justify-content:center;gap:4px;flex-wrap:wrap;}
+.vivid-mood-options button{border:2px solid #d6e4ce;border-radius:10px;padding:4px;background:white;}
+.vivid-mood-options button[aria-pressed=true]{border-color:#65ad41;background:#e5f6d9;}
+.vivid-mood-options .game-art{width:40px;height:40px;}
+.vivid-reset{font-size:12px;font-weight:800;color:#4c8836;margin-top:9px;}
+.vivid-mood p{font-size:11px;color:#70816e;}
+@keyframes vivid-bounce{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-9px) rotate(2deg)}}
+@keyframes vivid-sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg) translateY(-3px)}}
+@media(max-width:700px){.capy-trail-dashboard .nav-icon .game-art{width:24px;height:24px;}.capy-trail-dashboard .trail-step{grid-template-columns:46% 54%;min-height:106px;}.vivid-path-character{display:none;}.vivid-hero{padding:15px;}.vivid-hero h1{font-size:24px;}.vivid-hero .game-art{height:100px;}.vivid-shop-row{gap:7px;padding:10px;}.vivid-shop-row .game-art{width:32px;height:32px;}}
+@media(prefers-reduced-motion:reduce){.vivid-path-character,.vivid-milestone-capy,.vivid-rail-capy,.vivid-hero .game-art{animation:none;}}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>CapyLingo</title>
+<g fill="#cd8551" stroke="#874c31" stroke-width="3"><circle cx="14" cy="15" r="9"/><circle cx="50" cy="15" r="9"/></g>
+<g fill="#814329"><circle cx="14" cy="15" r="5"/><circle cx="50" cy="15" r="5"/></g>
+<path d="M32 9C15 9 5 22 4 40Q3 60 32 60T60 40C59 22 49 9 32 9" fill="#efb278" stroke="#965534" stroke-width="3"/>
+<ellipse cx="32" cy="43" rx="18" ry="14" fill="#ffdaaa"/>
+<g fill="#553222"><ellipse cx="18" cy="31" rx="3.5" ry="4.5"/><ellipse cx="46" cy="31" rx="3.5" ry="4.5"/><path d="M26 38Q26 34 32 34T38 38Q32 47 26 38"/></g>
+<path d="M32 40V44Q28 50 24 45M32 44Q36 50 40 45" fill="none" stroke="#553222" stroke-linecap="round" stroke-width="2.6"/>
+<path d="M11 39h5m32 0h5" stroke="#f78372" stroke-linecap="round" stroke-width="5"/>
+<path d="M32 12Q24 14 21 3Q32 2 32 12Q34 0 46 2Q43 13 32 12" fill="#75c52d"/></svg>

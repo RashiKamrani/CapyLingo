@@ -1,0 +1,11 @@
+/* Import once in app/layout.tsx after the existing styles. Original logo stays unchanged. */
+.capy-trail-dashboard .trail-milestone-capy{background-image:url("/capy-art/celebrate.svg");}
+.capy-trail-dashboard .trail-guide-capy{background-image:url("/capy-art/read.svg");}
+.capy-trail-dashboard .mascot-card .mascot{background-image:url("/capy-art/wave.svg");}
+.capy-loading .capy-character{background-image:url("/capy-art/rest.svg");}
+.capy-lesson .capy-character.lesson-mascot{background-image:url("/capy-art/listen.svg");}
+.capy-result .result-modal .capy-character{background-image:url("/capy-art/rest.svg");}
+.capy-result .celebration .capy-character{background-image:url("/capy-art/celebrate.svg");}
+@keyframes capy-art-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.capy-trail-dashboard .trail-milestone-capy,.capy-trail-dashboard .trail-guide-capy{animation:capy-art-bob 3s ease-in-out infinite;}
+@media(prefers-reduced-motion:reduce){.capy-trail-dashboard .trail-milestone-capy,.capy-trail-dashboard .trail-guide-capy{animation:none;}}

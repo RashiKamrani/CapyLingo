@@ -1,0 +1,48 @@
+/* Smooth motion without slowing down navigation or trapping keyboard focus. */
+html{scroll-behavior:smooth;}
+.capy-trail-dashboard .nav-item{transition:background .18s ease,border-color .18s ease,color .18s ease,transform .18s ease;will-change:auto;}
+.capy-trail-dashboard .nav-item:active{transform:scale(.97);}
+.capy-trail-dashboard .nav-item:focus-visible,.capy-trail-dashboard button:focus-visible,.capy-trail-dashboard a:focus-visible{outline:3px solid #639fdd;outline-offset:3px;}
+.capy-page-enter{animation:capy-page-in .24s cubic-bezier(.2,.75,.3,1) both;}
+@keyframes capy-page-in{from{opacity:.45;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.capy-trail-dashboard .course-dropdown,.capy-trail-dashboard .vivid-streak-pop{animation:capy-page-in .16s ease-out both;}
+.capy-trail-dashboard .nav-icon .game-art{transition:transform .18s ease;}
+.capy-trail-dashboard .nav-item:hover .game-art{transform:translateY(-2px);}
+.capy-trail-dashboard .stat:has(.game-art){transition:transform .15s ease;}
+.capy-trail-dashboard button.stat:hover{transform:scale(1.07);}
+.capy-social-tabs button{transition:background .18s ease,color .18s ease,border-color .18s ease;}
+.capy-friend button{transition:background .18s;}
+.capy-friend button:hover{background:#e5f4dc;}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}.capy-page-enter,.capy-trail-dashboard .course-dropdown,.capy-trail-dashboard .vivid-streak-pop{animation:none;}.capy-trail-dashboard .nav-item{transition:none;}}
+.capy-profile .profile-mini-gem{width:17px;height:17px;}
+.capy-community{scroll-margin-top:110px;}
+.capy-community-button{cursor:pointer;}
+.capy-friend button:disabled{opacity:.6;cursor:wait;}
+
+/* Keep one mounted banner so the browser interpolates the unit colors. */
+.capy-trail-dashboard .vivid-unit-0 { --unit:#58cc02; --unit-shadow:#46a302; --unit-light:#e1f7cf; }
+.capy-trail-dashboard .vivid-unit-1 { --unit:#b36be2; --unit-shadow:#8b49b6; --unit-light:#f2e4ff; }
+.capy-trail-dashboard .vivid-unit-2 { --unit:#00ac91; --unit-shadow:#00866f; --unit-light:#d4f7ef; }
+.capy-trail-dashboard .path-header {
+  position:sticky;
+  top:90px;
+  z-index:8;
+  background-color:var(--unit);
+  border-color:var(--unit-shadow);
+  box-shadow:0 -12px 0 white;
+  transition:background-color 320ms ease-in-out,border-color 320ms ease-in-out;
+}
+.path-header .trail-guide-button {
+  border-color:var(--unit-shadow);
+  color:white;
+  transition:border-color 320ms ease-in-out,background-color 140ms ease;
+}
+.path-header :is(.trail-unit-label,p){color:#ffffffdf}
+.unit-caption {animation:caption-in 180ms ease-out}
+@keyframes caption-in {from {opacity:.45;transform:translateY(3px)} to {opacity:1;transform:none}}
+.trail-separator {display:flex;align-items:center;gap:14px;margin:36px 0;color:#888;font-weight:900;text-align:center}
+.trail-separator::before,.trail-separator::after {content:"";flex:1;height:2px;background:#e5e5e5}
+@media(prefers-reduced-motion:reduce){
+  .capy-trail-dashboard .path-header,.path-header .trail-guide-button {transition:none}
+  .unit-caption {animation:none}
+}

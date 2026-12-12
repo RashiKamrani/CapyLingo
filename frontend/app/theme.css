@@ -1,0 +1,133 @@
+.theme-switch,.sprint{border:2px solid #e5e5e5;border-radius:18px;background:white;color:#444;padding:20px;width:100%;margin:18px 0 28px}
+.theme-switch,.sprint h3,.sprint-score{display:flex;gap:12px;align-items:center}
+.theme-switch{cursor:pointer;font-size:17px}
+.theme-switch span{margin-left:auto;background:#eee;border-radius:24px;padding:5px 16px}
+.theme-switch[aria-checked=true] span{background:#58cc02;color:#153b0b}
+.sprint{text-align:left}
+.sprint h3{font-size:21px;margin:0 0 10px}
+.sprint h3 svg{color:#1cb0f6}
+.sprint p{margin:10px 0;line-height:1.45}
+.sprint .primary-button{margin:10px 0 0;width:100%;font-size:15px}
+.sprint-score{margin:20px 0}
+.sprint-score progress{min-width:0;flex:1;accent-color:#1cb0f6}
+.sprint h2{text-align:center;margin:20px 0}
+.sprint-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sprint-grid button,.sprint-stop{padding:13px 6px;background:white;color:#444;border:2px solid #ddd;border-bottom-width:4px;border-radius:14px;font-size:16px;cursor:pointer;touch-action:manipulation}
+.sprint-grid button:hover{background:#ddf4ff;color:#1899d6}
+.sprint-grid button:active{transform:translateY(2px)}
+.sprint-stop{color:#1899d6;border:0;padding:6px 0}
+@media(max-width:420px){.sprint{padding:14px}.sprint h3{font-size:18px}}
+html[data-theme=dark]{
+ color-scheme:dark;--night:#131f24;--panel:#1b2b34;--line:#374c57;--ink:#eef6fa;--sub:#b1c6d0;
+}
+html[data-theme=dark] :is(body,.capy-trail-dashboard,.sidebar,.topbar,.trail-unit,.trail-walk,.section-panel,.vivid-page,.lesson-screen,.lesson-footer,.loading-screen,.result-screen,.capy-profile,.course-catalog,.full-guidebook,.stat-flyout .course-choice,.nav-item,.sprint-stop,.capy-community-button){
+ background-color:var(--night)!important;color:var(--ink)!important;border-color:var(--line)!important
+}
+html[data-theme=dark] :is(.capy-trail-dashboard,.lesson-screen,.capy-profile,.result-screen,.vivid-page,.capy-profile-section){--border:var(--line);--muted:var(--sub);--capy-ink:var(--ink)}
+html[data-theme=dark] :is(.info-card,.stat-flyout,.chess,.theme-switch,.sprint,.sprint-grid button,.more-menu,.more-menu button,.next-section,.next-section button,.course-tile,.course-modal,.guide-tip,.guide-phrase,.capy-stat-tile,.capy-profile-section,.capy-achievement-row,.capy-avatar-modal,.choice,.word-chip,.question-bubble p,.text-answer,.answer-area,.result-modal,.result-stat,.setting-row,.ranking-row,.vivid-mood,.vivid-shop-row,.conversation,.vivid-quest,.week-strip,.capy-community,.course-filter label,.course-filter input,.course-filter select,.capy-social-tabs,.capy-social-tabs button,.capy-community-button,.refill-row,.capy-friend,.guide-back){
+ background-color:var(--panel)!important;color:var(--ink)!important;border-color:var(--line)!important;box-shadow:none
+}
+html[data-theme=dark] :is(h1,h2,h3,h4,strong,.guide-tip td,.capy-profile-identity,.setting-row span,.ranking-row,.course-tile strong,.capy-stat-tile,.stat.flag,.feedback-content,.trail-guide-button){color:var(--ink)!important}
+html[data-theme=dark] :is(p,small,.muted,.league-summary,.capy-profile-heading span,.unit-divider,.capy-achievement-title span,.capy-stat-tile span,.brand-tagline,.phone-brand span){color:var(--sub)!important}
+html[data-theme=dark] .capy-trail-dashboard .path-header{box-shadow:0 -20px var(--night)}
+html[data-theme=dark] :is(.nav-active,.nav-item:hover,.course-choice[aria-pressed=true],.stat[aria-expanded=true],.choice.selected,.sprint-grid button:hover,.course-active,.current-user,.capy-social-tabs button[aria-pressed=true]){background-color:#153f56!important;border-color:#1cb0f6!important;color:#77d3ff!important}
+html[data-theme=dark] :is(.nav-icon,.game-art,.league-summary,.upgrade:after,.friends-card i,.bonus-chest,.chess i,.conversation){mix-blend-mode:normal}
+html[data-theme=dark] :is(.sidebar .nav-item .nav-icon,.bonus-chest,.chess i,.conversation,.friends-card i,.topbar .blue .game-art,.topbar .red .game-art){background-image:none!important}
+html[data-theme=dark] .sidebar .nav-icon .game-art{display:block;width:30px;height:30px}
+html[data-theme=dark] .bonus-chest{background-image:url(/capy-art/chest.svg)!important}
+html[data-theme=dark] .topbar .blue .game-art{background-image:url(/capy-art/gem.svg)!important}
+html[data-theme=dark] .topbar .red .game-art{background-image:url(/capy-art/heart.svg)!important}
+html[data-theme=dark] .conversation{padding-right:18px}
+html[data-theme=dark] :is(.friends-card i,.chess i){display:none}
+html[data-theme=dark] .trail-locked .trail-node-face,html[data-theme=dark] .trail-walk .trail-milestone-icon:not(.earned){background:#37464f;color:#81929b;box-shadow:0 8px #24353e}
+html[data-theme=dark] .trail-locked .trail-node{background:none}
+html[data-theme=dark] .lesson-footer.feedback-correct{background:#123e30!important}
+html[data-theme=dark] .lesson-footer.feedback-wrong{background:#532630!important}
+html[data-theme=dark] .choice.matched{background:#254d35!important;border-color:#58cc02!important}
+html[data-theme=dark] .slot-orange .stat-flyout h3{color:#ffb34e!important}
+html[data-theme=dark] .stat-flyout .refill-row b{color:#eb93ff}
+html[data-theme=dark] .stat-flyout::before{border-color:var(--line)}
+html[data-theme=dark] .capy-trail-dashboard .brand-lockup .brand-tagline{color:#bfdfa9!important}
+html[data-theme=dark] .course-choice:hover{background-color:#244555!important}
+html[data-theme=dark] .vivid-mood-options button{background:#263b46}
+html[data-theme=dark] .capy-profile-cover,html[data-theme=dark] .guide-cover{background:#234250!important}
+html[data-theme=dark] .week-strip i:not(.day-done){background:#354854}
+html[data-theme=dark] .guide-tip :is(table,tr,td,th){background:#213641;color:white}
+
+html[data-theme=dark] .capy-trail-dashboard{--line:#374c57}
+html[data-theme=dark] .sidebar .nav-item .nav-icon{mix-blend-mode:normal}
+html[data-theme=dark] .sidebar .nav-item:not(.nav-active){border-color:transparent!important}
+html[data-theme=dark] :is(.course-catalog-intro,.guide-tip,.guide-cover,.course-tile,.capy-stat-tile,.capy-profile-section,.vivid-quest,.capy-achievement-row,.result-stat,.question-bubble p){background-image:none!important}
+html[data-theme=dark] :is(.course-tag,.capy-course-chip,.choice-number,.pair-badge,.capy-voice-setting,.capy-audio-toggle,.audio-button){background:#314859;color:#d4f6ff}
+html[data-theme=dark] .course-catalog-intro{background:#1b2b34!important}
+html[data-theme=dark] .slot-flag .course-choice svg{background:white}
+.capy-stats .theme-quick{display:grid;place-items:center;flex:none;width:36px;height:38px;border-radius:12px;background:#edf2ff;color:#5258c6;border:0;cursor:pointer}
+.capy-stats .theme-quick[aria-checked=true]{color:#ffd64d;background:#354752}
+.capy-stats .theme-quick:hover{box-shadow:0 0 0 2px #8e94ff}
+.capy-trail-dashboard .capy-stats .stat{padding-inline:3px}
+@media(max-width:700px){
+ .capy-stats .theme-quick{width:31px;height:36px}
+ .capy-trail-dashboard .capy-stats .stat{gap:2px;padding-inline:1px}
+ .capy-trail-dashboard .phone-brand{margin-bottom:24px}
+}
+@media(max-width:370px){.capy-stats .stat.flag span:last-child{display:none}}
+
+.capy-stats .theme-quick span{display:none}
+@media(min-width:1171px){
+ .capy-stats .theme-quick{display:flex;justify-content:center;align-items:center;gap:4px;width:72px;border:1px solid #a9b2ff;border-bottom-width:3px}
+ .capy-stats .theme-quick span{display:inline;font-size:14px}
+ .capy-stats .theme-quick svg{width:18px}
+ .capy-trail-dashboard .capy-stats .stat{font-size:15px;gap:3px}
+ .capy-trail-dashboard .capy-stats .stat .game-art{width:22px;height:22px}
+}
+@media(max-width:1170px){.capy-stats .theme-quick{border:2px solid #b9c6fd;border-bottom-width:3px}}
+
+.race{--race:#7749df;--accent:#5630ac;--wash:#f2eeff;overflow:hidden;scroll-margin:100px 0}
+.race[data-mode="0"]{--race:#008bad;--accent:#00628f;--wash:#e1f8ff}
+.race[data-mode="2"]{--race:#ce561f;--accent:#9b3419;--wash:#fff0df}
+.race-banner,.badge-spotlight{position:relative;display:flex;align-items:center;justify-content:space-between;background:radial-gradient(circle at 93% 85%,#ffffff20 0 23%,transparent 23.3%),linear-gradient(115deg,var(--accent),var(--race));margin:-20px -20px 16px;padding:22px;min-height:135px;color:white}
+.race-banner small,.badge-spotlight small{display:flex;align-items:center;gap:5px;font-size:12px;font-weight:1000;letter-spacing:1px}
+.race .race-banner h3,.capy-profile .badge-spotlight h3{color:white;font-size:24px;margin:6px 0;line-height:1.2}
+.race-banner .game-art,.badge-spotlight .capy-art{width:26%;height:110px;min-width:76px;flex-shrink:0}
+.race-modes,.badge-filters,.race-result{display:flex;gap:8px;justify-content:space-between}
+.race-modes button,.badge-filters button{flex:1;min-width:0;cursor:pointer;background:white;color:#596675;border:2px solid #e2e7eb;border-bottom-width:4px;border-radius:13px;font-size:14px;padding:10px 2px;font-weight:900}
+.race-modes button b,.race-result b{display:block;font-size:22px;text-align:center}
+.race-modes button[aria-pressed=true]{color:var(--race);border-color:var(--race);background:var(--wash)}
+.race .race-target{display:flex;align-items:center;gap:10px;background:var(--wash);padding:9px 14px;border-radius:14px;font-weight:900;color:var(--accent)}
+.race-target>div{flex:1;min-width:0}
+.race .race-target progress{display:block;margin:4px 0 0;width:100%;height:12px;accent-color:var(--race)}
+.race .primary-button{background:var(--race);border-color:var(--accent);color:white}
+.race .sprint-score[data-low=true]{color:#ff4b4b}
+.race .sprint-score[data-low=true] progress{accent-color:#ff4b4b}
+.race .race-feedback{text-align:center;font-weight:800;min-height:24px}
+.race-result{margin:0 0 16px}
+.race-result b{color:var(--race);flex:1}
+.race-result small{display:block;font-size:13px;color:#778}
+.capy-profile .badge-spotlight{--race:#009c9c;--accent:#126079;border-radius:18px;margin:15px 0;justify-content:flex-start;gap:16px}
+.capy-profile .badge-spotlight p{margin:0;color:white!important;font-size:15px}
+.badge-spotlight button{background:none;color:#fff;border:0;padding:10px 0 0;cursor:pointer;font-size:16px}
+.badge-filters{margin:12px 0}
+.badge-filters button[aria-pressed=true]{background:#ddf4ff;color:#167da7;border-color:#84d8ff}
+.capy-earned .capy-achievement-icon{box-shadow:0 0 0 4px #ffdf8044}
+html[data-theme=dark] :is(.race-modes button,.badge-filters button,.race-target){background:#243a48;color:#fff;border-color:#435868}
+html[data-theme=dark] :is(.race-modes,.badge-filters) button[aria-pressed=true]{background:#184558;border-color:#3ebef2;color:#8edcff}
+html[data-theme=dark] .race-result b{color:#84d8ff}
+@media(max-width:480px){
+ .race-banner{margin:-20px -20px 14px;padding:20px;min-height:122px}
+ .race-banner .game-art,.badge-spotlight .capy-art{height:80px;min-width:58px}
+ .race .race-banner h3,.capy-profile .badge-spotlight h3{font-size:20px}
+ .race-modes button,.badge-filters button{font-size:12px}
+ .race-modes button b{font-size:18px}
+ .race-modes,.badge-filters{gap:5px}
+ .capy-profile .badge-spotlight{padding:14px;gap:8px}
+ .race .race-target{font-size:14px;padding:8px}
+ .race .race-target .game-art{width:30px}
+ .race .sprint-score{font-size:14px}
+ .race .race-banner span{font-size:14px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .race-banner .game-art,.badge-spotlight .capy-art{animation:capy-hop 2.8s ease-in-out infinite}
+ @keyframes capy-hop{0%,78%,100%{transform:translateY(0) rotate(-2deg)}88%{transform:translateY(-7px) rotate(4deg)}}
+ .race h2,.race-result,.capy-achievement-list .capy-earned{animation:capy-pop .24s ease-out}
+ @keyframes capy-pop{from{opacity:.6;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+}

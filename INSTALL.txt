@@ -1,0 +1,22 @@
+FRONTEND COMPATIBILITY UPDATE — extract into the duolingo-clone project root.
+This package contains frontend/ only. It restores the previous dashboard,
+course catalog, guidebooks, audio lesson player, and artwork while adding
+smooth navigation and a faceted diamond.
+
+In frontend/app/layout.tsx keep exactly one:
+import "./capy-characters.css";
+
+The new frontend expects these future backend contracts:
+GET /api/path?language=fr -> existing LearningPath response with course="French"
+GET /api/social -> {following: string[], followers: string[]}
+POST /api/social/follow -> body {username: string, follow: boolean}
+and response {following: string[], followers: string[]}.
+
+Without the backend update Spanish stays usable, French displays an explanatory
+message, and following falls back to browser-local preferences; real followers
+cannot be populated until the server endpoints exist. Existing database stays
+untouched. The frontend uses NEXT_PUBLIC_API_URL (or NEXT_PUBLIC_API_BASE_URL)
+and defaults to http://127.0.0.1:8000.
+
+Install this package only if you are ready to replace the frontend UI files.
+Keep your existing frontend/lib/api.ts, globals.css, layout.tsx and env file.
